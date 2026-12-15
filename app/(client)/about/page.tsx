@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { ArrowRight, CheckCircle2, ShieldCheck, Sparkles, Zap, Heart } from 'lucide-react';
+import { ArrowRight, CheckCircle2 } from 'lucide-react';
 import { AppContainer } from '@/components/Container';
 import { Button } from '@/components/ui/button';
 
@@ -15,7 +15,8 @@ const VALUES = [
   },
   {
     title: 'Customer-First Support',
-    description: 'Local assistance right here in Phnom Penh, with straightforward return policies and real human replies.',
+    description:
+      'Local assistance right here in Phnom Penh, with straightforward return policies and real human replies.',
   },
 ];
 
@@ -26,8 +27,7 @@ export default function AboutPage() {
         {/* Hero Section */}
         <section className="grid items-center gap-12 md:grid-cols-12 lg:gap-16">
           <div className="max-w-xl md:col-span-7 space-y-5">
-            <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-[#C8102E]">
-              <Sparkles className="size-3.5" />
+            <span className="inline-block text-xs font-semibold uppercase tracking-[0.2em] text-[#C8102E]">
               About vStore
             </span>
             <h1 className="text-3xl font-extrabold tracking-tight text-slate-950 sm:text-4xl md:text-5xl/tight">
@@ -38,25 +38,29 @@ export default function AboutPage() {
               considered collection of gear for creators, engineers, and everyday tech enthusiasts across Cambodia.
             </p>
             <div className="flex flex-wrap gap-3 pt-2">
-              <Button asChild size="lg" className="rounded-2xl font-semibold shadow-md">
+              <Button asChild size="lg" className="rounded-md font-semibold">
                 <Link href="/products" className="gap-2">
                   Browse Catalog <ArrowRight size={16} />
                 </Link>
               </Button>
-              <Button variant="outline" size="lg" asChild className="rounded-2xl border-slate-300 hover:bg-red-50 hover:text-[#C8102E]">
+              <Button
+                variant="outline"
+                size="lg"
+                asChild
+                className="rounded-md border-slate-300 hover:bg-red-50 hover:text-[#C8102E]"
+              >
                 <Link href="/contact">Get in Touch</Link>
               </Button>
             </div>
           </div>
 
-          <div className="relative flex aspect-square items-center justify-center overflow-hidden rounded-3xl border border-red-100 bg-gradient-to-br from-red-50 via-amber-50/40 to-white p-8 shadow-xl md:col-span-5">
-            <div className="absolute size-64 rounded-full bg-gradient-to-tr from-red-500/20 to-amber-300/20 blur-2xl" />
+          <div className="relative flex aspect-square items-center justify-center overflow-hidden rounded-md border border-slate-200 bg-slate-50 p-8 md:col-span-5">
             <Image
               src="/assets/banner_img_01.png"
               alt="vStore featured showcase"
               width={600}
               height={600}
-              className="relative z-10 h-auto w-full max-w-sm object-contain drop-shadow-xl"
+              className="relative z-10 h-auto w-full max-w-sm object-contain"
               priority
             />
           </div>
@@ -65,9 +69,7 @@ export default function AboutPage() {
         {/* Guiding Principles */}
         <section className="mt-20 border-t border-slate-200/80 pt-16 sm:mt-28">
           <div className="max-w-2xl">
-            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#C8102E]">
-              Our Principles
-            </span>
+            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#C8102E]">Our Principles</span>
             <h2 className="mt-2 text-2xl font-bold tracking-tight text-slate-950 sm:text-3xl">
               Less noise. More dependable essentials.
             </h2>
@@ -80,9 +82,9 @@ export default function AboutPage() {
             {VALUES.map((val) => (
               <div
                 key={val.title}
-                className="rounded-2xl border border-slate-100 bg-white p-6 shadow-md transition-all hover:-translate-y-1 hover:shadow-xl hover:border-red-100"
+                className="rounded-md border border-slate-200 bg-white p-6 transition-colors hover:border-red-200"
               >
-                <div className="flex size-11 items-center justify-center rounded-xl bg-red-50 text-[#C8102E] shadow-xs">
+                <div className="flex size-10 items-center justify-center rounded-sm bg-red-50 text-[#C8102E]">
                   <CheckCircle2 className="size-5" />
                 </div>
                 <h3 className="mt-4 text-base font-bold text-slate-900">{val.title}</h3>

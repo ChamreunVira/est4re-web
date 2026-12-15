@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'vSt4re — Discover. Shop. Upgrade.',
+  title: 'eSt4re — Discover. Shop. Upgrade.',
   description: 'Your premier destination for the latest tech gadgets, smart devices, and lifestyle accessories.',
 };
 
