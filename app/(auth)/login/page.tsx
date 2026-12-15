@@ -9,6 +9,7 @@ import { Button } from '@/components/ui/button';
 import { authService } from '@/services/auth-service';
 import { AuthPaylaod } from '@/types';
 import { setToken } from '@/utils/tokenManager';
+import { useAppContext } from '@/context/AppContextProvider';
 import AUHT_ILLUSTRATION from '@/public/assets/auth_illustration.png';
 import BRAND_LOGO from '@/public/assets/estore.png';
 import Image from 'next/image';
@@ -23,6 +24,7 @@ const LoginPage = () => {
   const [errors, setErrors] = useState<LoginErrors>({});
   const [isSubmitting, setIsSubmitting] = useState(false);
   const router = useRouter();
+  const { updateUser } = useAppContext();
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const { name, value } = e.target;
@@ -49,6 +51,7 @@ const LoginPage = () => {
       const response = await authService.login(authData);
       if (response.success) {
         setToken(response.data.token);
+        updateUser(response.data.user);
         toast.success('Login successful.');
         router.replace('/');
       }

@@ -181,7 +181,7 @@ const CheckoutPage = () => {
         {/* Left Column: Delivery Address & Cart Items */}
         <div className="flex flex-col gap-8 lg:col-span-7">
           {/* Shipping Address Card */}
-          <div className="rounded-md border border-slate-100 bg-white p-6 shadow-md space-y-5 transition-shadow hover:shadow-lg">
+          <div className="rounded-md border border-slate-100 bg-white p-6 space-y-5 transition-shadow">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2.5">
                 <div className="flex size-9 items-center justify-center rounded bg-red-50 text-[#C8102E]">
@@ -363,7 +363,7 @@ const CheckoutPage = () => {
         {/* Right Column: Payment Method & Order Summary */}
         <div className="flex flex-col gap-6 lg:col-span-5">
           {/* Payment Method Card */}
-          <div className="rounded-md border border-slate-100 bg-white p-6 shadow-md space-y-4 transition-shadow hover:shadow-lg">
+          <div className="rounded-md border border-slate-100 bg-white p-6 space-y-4 transition-shadow hover:shadow-lg">
             <h2 className="text-base font-bold text-slate-900">Choose Payment Method</h2>
 
             <div className="grid gap-3 sm:grid-cols-2">
@@ -372,7 +372,7 @@ const CheckoutPage = () => {
                 onClick={() => setPaymentMethod(PaymentMethod.KHQR)}
                 className={`flex items-center gap-3 rounded-md border p-4 text-left font-semibold transition-all duration-200 cursor-pointer hover:-translate-y-0.5 active:scale-[0.98] ${
                   paymentMethod === PaymentMethod.KHQR
-                    ? 'border-[#C8102E] bg-red-50/60 text-[#C8102E] ring-2 ring-[#C8102E]/20 shadow-sm'
+                    ? 'border-[#C8102E] bg-red-50/60 text-[#C8102E] ring-2 ring-[#C8102E]/20'
                     : 'border-slate-200 bg-white text-slate-700 hover:border-slate-300 hover:shadow-xs'
                 }`}
               >
@@ -388,7 +388,7 @@ const CheckoutPage = () => {
                 onClick={() => setPaymentMethod(PaymentMethod.COD)}
                 className={`flex items-center gap-3 rounded-md border p-4 text-left font-semibold transition-all duration-200 cursor-pointer hover:-translate-y-0.5 active:scale-[0.98] ${
                   paymentMethod === PaymentMethod.COD
-                    ? 'border-[#C8102E] bg-red-50/60 text-[#C8102E] ring-2 ring-[#C8102E]/20 shadow-sm'
+                    ? 'border-[#C8102E] bg-red-50/60 text-[#C8102E] ring-2 ring-[#C8102E]/20'
                     : 'border-slate-200 bg-white text-slate-700 hover:border-slate-300 hover:shadow-xs'
                 }`}
               >
@@ -402,7 +402,7 @@ const CheckoutPage = () => {
           </div>
 
           {/* Order Summary Card */}
-          <div className="rounded-md border border-slate-100 bg-white p-6 shadow-md space-y-4 transition-shadow hover:shadow-lg">
+          <div className="rounded-md border border-slate-100 bg-white p-6 space-y-4 transition-shadow hover:shadow-lg">
             <h2 className="text-base font-bold text-slate-900">Order Summary</h2>
 
             <div className="space-y-2.5 text-sm">

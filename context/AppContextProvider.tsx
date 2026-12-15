@@ -57,6 +57,8 @@ export const AppContextProvider: React.FC<{ children: React.ReactNode }> = ({ ch
 
   const updateUser = (updatedUser: UserResponse) => {
     setUser(updatedUser);
+    setIsAuthenticated(true);
+    setIsAuthLoading(false);
   };
 
   const addToCart = async (productId: number, quantity: number = 1) => {
