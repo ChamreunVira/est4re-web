@@ -7,8 +7,8 @@ import { Button } from '@/components/ui/button';
 import { toast } from 'sonner';
 
 const CONTACT_CHANNELS = [
-  { icon: Mail, label: 'Email', value: 'hello@vstore.com', subtext: 'We reply within 24 hours' },
-  { icon: Phone, label: 'Phone', value: '+855 12 345 678', subtext: 'Mon–Fri from 9am to 6pm' },
+  { icon: Mail, label: 'Email', value: 'virachamreun@gmail.com', subtext: 'We reply within 24 hours' },
+  { icon: Phone, label: 'Phone', value: '+855 97 30 56 747', subtext: 'Mon–Fri from 9am to 6pm' },
   { icon: MapPin, label: 'Showroom', value: 'Phnom Penh, Cambodia', subtext: 'Open for appointments' },
 ];
 

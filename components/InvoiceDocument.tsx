@@ -1,5 +1,7 @@
 import { formatCurrency, formatOrderDate } from '@/lib/format';
 import type { Order } from '@/types';
+import brandLogo from '@/public/assets/estore.png';
+import Image from 'next/image';
 
 interface InvoiceDocumentProps {
   order: Order;
@@ -14,12 +16,16 @@ export function InvoiceDocument({ order }: InvoiceDocumentProps) {
           <p className="mt-1 text-gray-600">{order.order_number}</p>
         </div>
         <div className="text-right">
-          <p className="font-semibold">
-            <span className="text-rose-600 font-bold">v</span>Store
-          </p>
+          <Image
+            src={brandLogo}
+            alt="branding logo inside the invoice"
+            width={40}
+            height={40}
+            className="size-8 object-cover"
+          />
           <p className="text-gray-600">Phnom Penh, Cambodia</p>
         </div>
-    </header>
+      </header>
 
       <section className="grid grid-cols-2 gap-6 border-b border-gray-300 py-6">
         <div>

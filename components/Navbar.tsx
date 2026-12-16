@@ -5,7 +5,6 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import {
-  Heart,
   LogOut,
   Menu,
   Search,
@@ -39,9 +38,9 @@ interface NavItem {
 
 const NAV_ITEMS: NavItem[] = [
   { label: 'Home', href: '/' },
-  { label: 'Today', href: '/products?tab=today' },
-  { label: 'Following', href: '/products?tab=following' },
   { label: 'Shop', href: '/products' },
+  { label: 'About', href: '/about' },
+  { label: 'Contact', href: '/contact' },
 ];
 
 // const CURRENCY_OPTIONS = ['US', 'UK', 'UAE'];
