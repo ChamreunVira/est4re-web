@@ -15,7 +15,7 @@ export function InvoiceDocument({ order }: InvoiceDocumentProps) {
           <h2 className="text-2xl font-bold tracking-tight">INVOICE</h2>
           <p className="mt-1 text-gray-600">{order.order_number}</p>
         </div>
-        <div className="text-left">
+        <div className="text-right">
           <Image
             src={brandLogo}
             alt="branding logo inside the invoice"
